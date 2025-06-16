@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [[https://zakwan-ten.vercel.app/](https://my-website-zakwan.vercel.app/)]
 
-- 📫 How to reach me **zakwanmd162gmail.com**
+- 📫 How to reach me **zakwanmd16@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
