@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Full-Stack Development. Data Structures and Algorithms. Maths**
 
-- 👨‍💻 All of my projects are available at [https://zakwan-ten.vercel.app/](https://zakwan-ten.vercel.app/)
+- 👨‍💻 All of my projects are available at [[https://zakwan-ten.vercel.app/](https://my-website-zakwan.vercel.app/)]
 
 - 📫 How to reach me **zakwanmd162gmail.com**
 
